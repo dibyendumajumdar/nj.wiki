@@ -1,5 +1,4 @@
 # Notes to Myself
 
-* `git format-patch -1 <sha> > file.patch`
-* `git am < file.patch`
+TR_Options=traceIlGen,traceFull,traceAliases,traceUseDefs,log=trtrace.log
 
